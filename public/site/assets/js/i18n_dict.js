@@ -2452,6 +2452,18 @@
   "RP Nauticals Cruise Ship Gym Trainer brochure": "RP Nauticals क्रूज़ शिप जिम ट्रेनर ब्रोशर",
   "Cruise Ship Photographer / related photo roles": "क्रूज़ शिप फ़ोटोग्राफ़र / संबंधित फ़ोटो भूमिकाएँ",
   "Cruise Ship Gym Trainer → Fitness Manager": "क्रूज़ शिप जिम ट्रेनर → फिटनेस मैनेजर",
+  "Build a career at sea with clarity, preparation and trust.": "स्पष्टता, तैयारी और भरोसे के साथ समुद्र में करियर बनाएँ।",
+  "Explore Courses": "कोर्सेज देखें",
+  "Industry Experience": "उद्योग अनुभव",
+  "Courses & Specialist Services": "कोर्सेज और विशेषज्ञ सेवाएँ",
+  "Meet the People Behind RP Nauticals": "RP Nauticals के पीछे के लोग",
+  "Experienced professionals and dedicated people working together to guide the next generation of maritime talent.": "अनुभवी पेशेवर और समर्पित लोग मिलकर समुद्री प्रतिभा की अगली पीढ़ी का मार्गदर्शन करते हैं।",
+  "End-to-end maritime career support": "समुद्री करियर के लिए पूर्ण समर्थन",
+  "Pathways for every maritime ambition": "हर समुद्री लक्ष्य के लिए मार्ग",
+  "View all courses": "सभी कोर्सेज देखें",
+  "Meet the full team": "पूरी टीम से मिलें",
+  "View full team profiles": "पूरी टीम प्रोफ़ाइल देखें",
+  "Photo coming soon": "फ़ोटो जल्द आ रही है",
   "Qualification &amp; Certifications": "योग्यता और प्रमाणपत्र"
 };
 })(typeof window !== "undefined" ? window : globalThis);

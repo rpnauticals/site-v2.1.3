@@ -637,3 +637,14 @@
     transition: none;
   }
 }
+
+/* Premium alignment overrides */
+.elig-teaser-grid { gap: 28px; }
+.elig-teaser-panel {
+  border-radius: 16px;
+  border: 1px solid rgba(7,21,48,.08);
+  box-shadow: 0 16px 42px rgba(7, 21, 48, .08);
+}
+.elig-option {
+  border-radius: 12px;
+}

@@ -156,7 +156,7 @@
 }
 
 html[data-lang="hi"] body {
-  font-family: "Noto Sans Devanagari", var(--font-sans, "Inter", sans-serif);
+  font-family: "Noto Sans Devanagari", var(--font-sans, "Manrope", sans-serif);
 }
 
 html[data-lang="hi"] h1,
@@ -164,7 +164,7 @@ html[data-lang="hi"] h2,
 html[data-lang="hi"] h3,
 html[data-lang="hi"] .brand,
 html[data-lang="hi"] .btn {
-  font-family: "Noto Sans Devanagari", var(--font-display, "Sora", sans-serif);
+  font-family: "Noto Sans Devanagari", var(--font-display, "Cormorant Garamond", serif);
 }
 
 @media (max-width: 640px) {
