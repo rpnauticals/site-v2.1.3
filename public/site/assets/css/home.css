@@ -347,6 +347,18 @@ body.home .home-cta p {
 body.home .tst-card {
   border-color: var(--home-line);
 }
+body.home .tst-stars {
+  color: var(--home-ocean);
+}
+
+/* Mobile menu control on dark hero (beats shared !important toggle styles) */
+@media (max-width: 900px) {
+  body.home .nav.on-hero:not(.scrolled) .nav-toggle {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+}
 
 /* ---- Section heads ---- */
 body.home .section-head.left {
