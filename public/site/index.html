@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#071a3d" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/styles.css" />
 <link rel="stylesheet" href="assets/css/eligibility.css" />
 <link rel="stylesheet" href="assets/css/home.css" />
@@ -53,11 +53,12 @@
     </div>
   </div>
 </header>
+
 <main>
-  <!-- 1. HERO -->
+  <!-- HERO -->
   <section class="hero home-hero">
-    <div class="home-hero-media" aria-hidden="true">
-      <img src="assets/images/placeholders/merchant-ship.jpg" alt="" width="1600" height="1067" fetchpriority="high" />
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/ocean-container.jpg" alt="" width="2400" height="1600" fetchpriority="high" />
     </div>
     <div class="container home-hero-content">
       <div class="hero-inner">
@@ -65,63 +66,52 @@
         <h1 class="home-rise d2">Navigate Your Future.<em>Build Your Career at Sea.</em></h1>
         <p class="hero-lead home-rise d3">Your journey into the maritime industry starts with the right guidance, preparation and opportunities.</p>
         <div class="hero-actions home-rise d4">
-          <a class="btn home-btn-solid" href="courses.html">Explore Courses</a>
-          <a class="btn home-btn-ghost" href="contact.html">Book Free Counselling</a>
+          <a class="btn home-btn-ghost" href="courses.html">Explore Courses <span aria-hidden="true">→</span></a>
+          <a class="home-text-cta" href="contact.html">Book Free Counselling</a>
         </div>
       </div>
     </div>
     <div class="home-hero-stats" aria-label="RP Nauticals at a glance">
       <div class="container">
         <div class="home-hero-stats-grid">
-          <div class="home-stat">
-            <div class="num"><span data-count="50" data-suffix="+">0</span></div>
-            <div class="lbl">Successful Candidates</div>
-          </div>
-          <div class="home-stat">
-            <div class="num"><span data-count="5" data-suffix="+">0</span></div>
-            <div class="lbl">Years Experience</div>
-          </div>
-          <div class="home-stat">
-            <div class="num"><span data-count="16">0</span></div>
-            <div class="lbl">Specialist Services</div>
-          </div>
-          <div class="home-stat">
-            <div class="num"><span data-count="100" data-suffix="%">0</span></div>
-            <div class="lbl">Student-First Approach</div>
-          </div>
+          <div class="home-stat"><div class="num"><span data-count="50" data-suffix="+">0</span></div><div class="lbl">Successful Candidates</div></div>
+          <div class="home-stat"><div class="num"><span data-count="5" data-suffix="+">0</span></div><div class="lbl">Years Experience</div></div>
+          <div class="home-stat"><div class="num"><span data-count="16">0</span></div><div class="lbl">Specialist Services</div></div>
+          <div class="home-stat"><div class="num"><span data-count="100" data-suffix="%">0</span></div><div class="lbl">Student-First Approach</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. ABOUT -->
-  <section class="home-section home-about" aria-labelledby="intro-heading">
-    <div class="container">
-      <div class="home-about-grid">
-        <div class="home-about-copy reveal">
-          <p class="home-kicker dark">About RP Nauticals</p>
-          <h2 id="intro-heading">Honest guidance for a career at sea</h2>
-          <p class="home-lead">RP Nauticals helps aspiring seafarers navigate India’s most rewarding — and most confusing — career path with honest counselling, structured exam prep, and real support at every stage.</p>
-          <div class="home-about-rules">
-            <div>
-              <span class="home-rule-num">01</span>
-              <p>Clear route mapping for deck, engine, rating and cruise pathways</p>
-            </div>
-            <div>
-              <span class="home-rule-num">02</span>
-              <p>Structured preparation for entrance exams and sponsorship interviews</p>
-            </div>
-            <div>
-              <span class="home-rule-num">03</span>
-              <p>Documentation support from CDC and passport to sailing readiness</p>
-            </div>
-          </div>
-          <a class="home-text-link" href="about.html">Why choose RP Nauticals <span aria-hidden="true">→</span></a>
+  <!-- ABOUT — overlapping editorial -->
+  <section class="home-stage home-about" aria-labelledby="intro-heading">
+    <div class="home-about-stage">
+      <figure class="home-about-photo reveal">
+        <img src="assets/images/placeholders/navigation.jpg" alt="Maritime officer on a ship bridge" loading="lazy" width="1280" height="854" />
+      </figure>
+      <div class="home-about-panel reveal delay-1">
+        <p class="home-kicker">About RP Nauticals</p>
+        <h2 id="intro-heading">Honest guidance for a career <em>at sea</em></h2>
+        <p>RP Nauticals helps aspiring seafarers navigate India’s most rewarding — and most confusing — career path with honest counselling, structured exam prep, and real support at every stage.</p>
+        <div class="home-about-rules home-stagger">
+          <div><span>01</span><p>Clear route mapping for deck, engine, rating and cruise pathways</p></div>
+          <div><span>02</span><p>Structured preparation for entrance exams and sponsorship interviews</p></div>
+          <div><span>03</span><p>Documentation support from CDC and passport to sailing readiness</p></div>
         </div>
-        <figure class="home-about-media reveal delay-1">
-          <img src="assets/images/placeholders/navigation.jpg" alt="Maritime officer on a ship bridge" loading="lazy" width="1280" height="854" />
-        </figure>
+        <a class="home-text-cta dark" href="about.html">Why choose RP Nauticals <span aria-hidden="true">→</span></a>
       </div>
+    </div>
+  </section>
+
+  <!-- IMMERSIVE STATEMENT -->
+  <section class="home-immerse" aria-hidden="false">
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/ship-at-sea.jpg" alt="" loading="lazy" width="2400" height="1600" />
+    </div>
+    <div class="container">
+      <blockquote class="home-immerse-quote reveal">
+        <p>From first counselling to first ship — one clear plan, one trusted team.</p>
+      </blockquote>
     </div>
   </section>
 
@@ -130,378 +120,233 @@
     <div class="pc-track"></div>
   </section>
 
-  <!-- 3. WHY CHOOSE -->
-  <section class="home-section home-why" aria-labelledby="why-heading">
-    <div class="home-why-visual" aria-hidden="true">
-      <img src="assets/images/placeholders/ship-life.jpg" alt="" loading="lazy" width="1280" height="854" />
+  <!-- WHY CHOOSE — cinematic -->
+  <section class="home-stage home-why" aria-labelledby="why-heading">
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/container-ship-sea.jpg" alt="" loading="lazy" width="2400" height="1600" />
     </div>
-    <div class="container">
-      <div class="home-why-layout">
-        <div class="home-why-intro reveal">
-          <p class="home-kicker on-dark">Why Choose RP Nauticals</p>
-          <h2 id="why-heading">Built for clarity, not sales pitches</h2>
-          <p>We tell you what will work — and what will not — so you can commit to a maritime path with confidence.</p>
-        </div>
-        <ol class="home-why-list reveal delay-1">
-          <li>
-            <span class="idx">01</span>
-            <div>
-              <h3>Mentor-led guidance</h3>
-              <p>Every plan is drafted by someone who has actually sailed or trained cadets — not a salesperson.</p>
-            </div>
-          </li>
-          <li>
-            <span class="idx">02</span>
-            <div>
-              <h3>Radical transparency</h3>
-              <p>We tell you what won’t work as clearly as what will. No inflated promises. Ever.</p>
-            </div>
-          </li>
-          <li>
-            <span class="idx">03</span>
-            <div>
-              <h3>Structured preparation</h3>
-              <p>Focused syllabi, tested question banks, weekly mocks and one-to-one doubt sessions.</p>
-            </div>
-          </li>
-          <li>
-            <span class="idx">04</span>
-            <div>
-              <h3>Documentation done right</h3>
-              <p>CDC, passport, visa, SID — filed correctly the first time, tracked to completion.</p>
-            </div>
-          </li>
-          <li>
-            <span class="idx">05</span>
-            <div>
-              <h3>Student-first culture</h3>
-              <p>You’re a person, not a batch number. Small groups, personal attention, real relationships.</p>
-            </div>
-          </li>
-          <li>
-            <span class="idx">06</span>
-            <div>
-              <h3>Long-term partnership</h3>
-              <p>Support doesn’t stop when you sail. Renewals, upgrades, career moves — we’re still here.</p>
-            </div>
-          </li>
-        </ol>
+    <div class="container home-why-inner">
+      <div class="home-why-intro reveal">
+        <p class="home-kicker">Why Choose RP Nauticals</p>
+        <h2 id="why-heading">Built for clarity,<em> not sales pitches</em></h2>
+        <p>We tell you what will work — and what will not — so you can commit to a maritime path with confidence.</p>
       </div>
+      <ol class="home-why-grid home-stagger">
+        <li><span>01</span><h3>Mentor-led guidance</h3><p>Every plan is drafted by someone who has actually sailed or trained cadets — not a salesperson.</p></li>
+        <li><span>02</span><h3>Radical transparency</h3><p>We tell you what won’t work as clearly as what will. No inflated promises. Ever.</p></li>
+        <li><span>03</span><h3>Structured preparation</h3><p>Focused syllabi, tested question banks, weekly mocks and one-to-one doubt sessions.</p></li>
+        <li><span>04</span><h3>Documentation done right</h3><p>CDC, passport, visa, SID — filed correctly the first time, tracked to completion.</p></li>
+        <li><span>05</span><h3>Student-first culture</h3><p>You’re a person, not a batch number. Small groups, personal attention, real relationships.</p></li>
+        <li><span>06</span><h3>Long-term partnership</h3><p>Support doesn’t stop when you sail. Renewals, upgrades, career moves — we’re still here.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- 4. SERVICES -->
-  <section class="home-section home-services-sec" aria-labelledby="services-heading">
-    <div class="container">
-      <div class="home-sec-head reveal">
-        <p class="home-kicker dark">Our Services</p>
-        <h2 id="services-heading">End-to-end support for a life at sea</h2>
+  <!-- SERVICES — stacked cinematic bands -->
+  <section class="home-services-stack" aria-labelledby="services-heading">
+    <header class="home-band-head">
+      <div class="home-media-fill" aria-hidden="true">
+        <img src="assets/images/home/port-cranes.jpg" alt="" loading="lazy" width="2400" height="1594" />
+      </div>
+      <div class="container reveal">
+        <p class="home-kicker">Our Services</p>
+        <h2 id="services-heading">End-to-end support for a life <em>at sea</em></h2>
         <p>From entrance exams to CDC and international documentation — one team, one clear plan.</p>
       </div>
+    </header>
 
-      <div class="home-service-feature reveal">
-        <figure>
-          <img src="assets/images/placeholders/cadets.jpg" alt="Aspiring seafarers preparing for a maritime career" loading="lazy" width="1280" height="854" />
-        </figure>
-        <div>
-          <p class="home-kicker dark">Flagship support</p>
-          <h3>Career Counselling</h3>
-          <p>Honest guidance on entrance exams, cadet routes, and long-term career mapping — with no false promises.</p>
-          <a class="home-text-link" href="services/career-counselling.html">Explore counselling <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-
-      <div class="home-service-rows">
-        <article class="reveal">
-          <figure><img src="assets/images/placeholders/students.jpg" alt="Students preparing for maritime exams" loading="lazy" width="1280" height="854" /></figure>
-          <div>
-            <h3>Structured Coaching</h3>
-            <p>Focused preparation for IMU-CET, MERI, TMI, and sponsorship interviews with proven materials.</p>
-          </div>
-        </article>
-        <article class="reveal delay-1">
-          <figure><img src="assets/images/placeholders/certificate.jpg" alt="Maritime documentation and certificates" loading="lazy" width="1000" height="700" /></figure>
-          <div>
-            <h3>Documentation Support</h3>
-            <p>CDC (Indian, Panama, St Kitts), Passport, US Visa, SID — handled with speed and precision.</p>
-          </div>
-        </article>
-        <article class="reveal">
-          <figure><img src="assets/images/placeholders/deck-operations.jpg" alt="Deck operations on a commercial vessel" loading="lazy" width="1280" height="854" /></figure>
-          <div>
-            <h3>Sailing Readiness</h3>
-            <p>Basic DC, Watch Keeping, COP and eLearning — everything you need to step confidently onto your first ship.</p>
-          </div>
-        </article>
-        <article class="reveal delay-1">
-          <figure><img src="assets/images/placeholders/cadets.jpg" alt="Cadets ready for a maritime career" loading="lazy" width="1280" height="854" /></figure>
-          <div>
-            <h3>Re-apply Consultancy</h3>
-            <p>Lost documents, rejections, or repeat applications — expert help navigating the tricky cases.</p>
-          </div>
-        </article>
-        <article class="reveal">
-          <figure><img src="assets/images/placeholders/ship-life.jpg" alt="Life at sea aboard a commercial ship" loading="lazy" width="1280" height="854" /></figure>
-          <div>
-            <h3>Mentor Community</h3>
-            <p>Ongoing support from ex-seafarers and mentors who have walked the same path themselves.</p>
-          </div>
-        </article>
-        <article class="reveal delay-1 home-service-cta-tile">
-          <div>
-            <h3>See the full service map</h3>
-            <p>Explore every documentation, coaching and readiness pathway we support.</p>
-            <a class="btn home-btn-solid" href="services.html">All services</a>
-          </div>
-        </article>
-      </div>
-    </div>
+    <article class="home-band">
+      <div class="home-media-fill" aria-hidden="true"><img src="assets/images/placeholders/cadets.jpg" alt="" loading="lazy" width="1280" height="854" /></div>
+      <div class="container"><div class="home-band-copy reveal"><p class="home-kicker">01 · Flagship</p><h3>Career Counselling</h3><p>Honest guidance on entrance exams, cadet routes, and long-term career mapping — with no false promises.</p><a class="home-text-cta" href="services/career-counselling.html">Explore counselling →</a></div></div>
+    </article>
+    <article class="home-band reverse">
+      <div class="home-media-fill" aria-hidden="true"><img src="assets/images/placeholders/students.jpg" alt="" loading="lazy" width="1280" height="854" /></div>
+      <div class="container"><div class="home-band-copy reveal"><p class="home-kicker">02 · Coaching</p><h3>Structured Coaching</h3><p>Focused preparation for IMU-CET, MERI, TMI, and sponsorship interviews with proven materials.</p><a class="home-text-cta" href="services.html">See coaching pathways →</a></div></div>
+    </article>
+    <article class="home-band">
+      <div class="home-media-fill" aria-hidden="true"><img src="assets/images/home/containers-stack.jpg" alt="" loading="lazy" width="2400" height="1599" /></div>
+      <div class="container"><div class="home-band-copy reveal"><p class="home-kicker">03 · Documentation</p><h3>Documentation Support</h3><p>CDC (Indian, Panama, St Kitts), Passport, US Visa, SID — handled with speed and precision.</p><a class="home-text-cta" href="services/cdc-application.html">Documentation services →</a></div></div>
+    </article>
+    <article class="home-band reverse">
+      <div class="home-media-fill" aria-hidden="true"><img src="assets/images/placeholders/deck-operations.jpg" alt="" loading="lazy" width="1280" height="854" /></div>
+      <div class="container"><div class="home-band-copy reveal"><p class="home-kicker">04 · Readiness</p><h3>Sailing Readiness</h3><p>Basic DC, Watch Keeping, COP and eLearning — everything you need to step confidently onto your first ship.</p><a class="home-text-cta" href="services/basic-dc.html">Sailing readiness →</a></div></div>
+    </article>
+    <article class="home-band">
+      <div class="home-media-fill" aria-hidden="true"><img src="assets/images/home/bridge-view.jpg" alt="" loading="lazy" width="2400" height="1800" /></div>
+      <div class="container"><div class="home-band-copy reveal"><p class="home-kicker">05 · Support</p><h3>Re-apply Consultancy &amp; Mentor Community</h3><p>Lost documents, rejections, or repeat applications — plus ongoing support from ex-seafarers who have walked the same path.</p><a class="home-text-cta" href="services.html">All services →</a></div></div>
+    </article>
   </section>
 
-  <!-- 5. COURSES -->
-  <section class="home-section home-courses-sec" aria-labelledby="courses-heading">
+  <!-- COURSES — photographic mosaic -->
+  <section class="home-courses-mosaic" aria-labelledby="courses-heading">
     <div class="container">
-      <div class="home-sec-head reveal">
+      <header class="home-mosaic-head reveal">
         <p class="home-kicker dark">Explore Maritime Courses</p>
-        <h2 id="courses-heading">Pathways matched to your ambition</h2>
+        <h2 id="courses-heading">Pathways matched to your <em>ambition</em></h2>
         <p>Compare deck, engine, rating and cruise options with clear next steps.</p>
-      </div>
-
-      <div class="home-course-spotlight reveal">
-        <a href="courses/dns.html" class="home-course-feature">
-          <img src="assets/images/placeholders/deck-operations.jpg" alt="" loading="lazy" width="1280" height="854" />
-          <div class="home-course-feature-copy">
-            <span>Deck</span>
-            <h3>DNS</h3>
-            <p>1-year pre-sea diploma pathway toward officer ranks.</p>
-          </div>
-        </a>
-        <a href="courses/bsc-nautical-science.html" class="home-course-feature tall">
-          <img src="assets/images/placeholders/navigation.jpg" alt="" loading="lazy" width="1280" height="854" />
-          <div class="home-course-feature-copy">
-            <span>Deck</span>
-            <h3>B.Sc. Nautical</h3>
-            <p>Degree route with structured sea-time progression.</p>
-          </div>
-        </a>
-      </div>
-
-      <div class="home-course-grid">
-        <a class="home-course-item reveal" href="courses/gme.html">
-          <img src="assets/images/courses/gme-cover.jpg" alt="" loading="lazy" width="800" height="500" />
-          <div>
-            <span>Engine</span>
-            <h3>GME</h3>
-            <p>Graduate Marine Engineering after Mechanical B.Tech / B.E.</p>
-          </div>
-        </a>
-        <a class="home-course-item reveal delay-1" href="courses/gp-rating.html">
-          <img src="assets/images/placeholders/ship-life.jpg" alt="" loading="lazy" width="1280" height="854" />
-          <div>
-            <span>Rating</span>
-            <h3>GP Rating</h3>
-            <p>OS, Wiper and Fitter pathways with STCW grounding.</p>
-          </div>
-        </a>
-        <a class="home-course-item reveal" href="courses/eto.html">
-          <img src="assets/images/placeholders/marine-engineering.jpg" alt="" loading="lazy" width="1280" height="854" />
-          <div>
-            <span>Electrical</span>
-            <h3>ETO</h3>
-            <p>Electro-Technical Officer route for electrical streams.</p>
-          </div>
-        </a>
-        <a class="home-course-item reveal delay-1" href="courses/dme.html">
-          <img src="assets/images/courses/dme-cover.jpg" alt="" loading="lazy" width="800" height="500" />
-          <div>
-            <span>Engine</span>
-            <h3>DME</h3>
-            <p>Diploma in Marine Engineering for diploma holders.</p>
-          </div>
-        </a>
-        <a class="home-course-item reveal" href="courses/cruise.html">
-          <img src="assets/images/FY26-DCL-Midnight-Magic-Hero-Image_Digital_16x9.jpg" alt="" loading="lazy" width="1600" height="900" />
-          <div>
-            <span>Cruise</span>
-            <h3>Cruise Careers</h3>
-            <p>Photography and Gym Trainer pathways with placement support.</p>
-          </div>
-        </a>
-        <a class="home-course-item reveal delay-1" href="courses/imucet.html">
-          <img src="assets/images/placeholders/students.jpg" alt="" loading="lazy" width="1280" height="854" />
-          <div>
-            <span>Entrance</span>
-            <h3>IMU-CET</h3>
-            <p>Preparation for India’s key Merchant Navy entrance test.</p>
-          </div>
-        </a>
-      </div>
-
-      <div class="home-center reveal">
-        <a class="btn home-btn-solid" href="courses.html">View all courses</a>
-      </div>
+      </header>
+    </div>
+    <div class="home-mosaic">
+      <a href="courses/dns.html" class="home-mosaic-tile xl reveal">
+        <img src="assets/images/placeholders/deck-operations.jpg" alt="" loading="lazy" width="1280" height="854" />
+        <div><span>Deck</span><h3>DNS</h3><p>1-year pre-sea diploma pathway toward officer ranks.</p></div>
+      </a>
+      <a href="courses/bsc-nautical-science.html" class="home-mosaic-tile tall reveal delay-1">
+        <img src="assets/images/placeholders/navigation.jpg" alt="" loading="lazy" width="1280" height="854" />
+        <div><span>Deck</span><h3>B.Sc. Nautical</h3><p>Degree route with structured sea-time progression.</p></div>
+      </a>
+      <a href="courses/gme.html" class="home-mosaic-tile reveal">
+        <img src="assets/images/courses/gme-cover.jpg" alt="" loading="lazy" width="800" height="500" />
+        <div><span>Engine</span><h3>GME</h3><p>Graduate Marine Engineering after Mechanical B.Tech / B.E.</p></div>
+      </a>
+      <a href="courses/gp-rating.html" class="home-mosaic-tile reveal delay-1">
+        <img src="assets/images/home/aerial-ship.jpg" alt="" loading="lazy" width="2400" height="1600" />
+        <div><span>Rating</span><h3>GP Rating</h3><p>OS, Wiper and Fitter pathways with STCW grounding.</p></div>
+      </a>
+      <a href="courses/eto.html" class="home-mosaic-tile reveal">
+        <img src="assets/images/placeholders/marine-engineering.jpg" alt="" loading="lazy" width="1280" height="854" />
+        <div><span>Electrical</span><h3>ETO</h3><p>Electro-Technical Officer route for electrical streams.</p></div>
+      </a>
+      <a href="courses/dme.html" class="home-mosaic-tile reveal delay-1">
+        <img src="assets/images/courses/dme-cover.jpg" alt="" loading="lazy" width="800" height="500" />
+        <div><span>Engine</span><h3>DME</h3><p>Diploma in Marine Engineering for diploma holders.</p></div>
+      </a>
+      <a href="courses/cruise.html" class="home-mosaic-tile wide reveal">
+        <img src="assets/images/home/cruise-ocean.jpg" alt="" loading="lazy" width="2400" height="1600" />
+        <div><span>Cruise</span><h3>Cruise Careers</h3><p>Photography and Gym Trainer pathways with placement support.</p></div>
+      </a>
+      <a href="courses/imucet.html" class="home-mosaic-tile reveal delay-1">
+        <img src="assets/images/placeholders/students.jpg" alt="" loading="lazy" width="1280" height="854" />
+        <div><span>Entrance</span><h3>IMU-CET</h3><p>Preparation for India’s key Merchant Navy entrance test.</p></div>
+      </a>
+    </div>
+    <div class="container home-center reveal">
+      <a class="btn home-btn-ghost dark" href="courses.html">View all courses <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
-  <!-- 6. ELIGIBILITY -->
-  <section class="home-section home-elig" id="find-eligible-courses" aria-labelledby="elig-teaser-heading">
-    <div class="container">
-      <div class="home-elig-panel">
-        <div class="home-elig-copy reveal">
-          <p class="home-kicker on-dark">Course Matcher</p>
-          <h2 id="elig-teaser-heading">Find Your Eligible Courses</h2>
-          <p>Not sure whether DNS, GP Rating, GME, DME or ETO fits your education? Select your qualification, stream and marks — we’ll map suitable Merchant Navy pathways in minutes.</p>
-          <ul class="home-elig-points">
-            <li>One-click answers only — no typing, no login</li>
-            <li>Academic eligibility guidance for deck, engine, rating and electrical routes</li>
-            <li>Clear Eligible / Potentially Eligible / Not Eligible results</li>
-          </ul>
-          <div class="hero-actions">
-            <a class="btn home-btn-solid" href="find-eligible-courses.html">Check My Eligibility</a>
-            <a class="btn home-btn-ghost" href="courses.html">Browse All Courses</a>
-          </div>
+  <!-- ELIGIBILITY -->
+  <section class="home-stage home-elig" id="find-eligible-courses" aria-labelledby="elig-teaser-heading">
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/antwerp-containers.jpg" alt="" loading="lazy" width="2400" height="1413" />
+    </div>
+    <div class="container home-elig-layout">
+      <div class="home-glass reveal">
+        <p class="home-kicker">Course Matcher</p>
+        <h2 id="elig-teaser-heading">Find Your Eligible Courses</h2>
+        <p>Not sure whether DNS, GP Rating, GME, DME or ETO fits your education? Select your qualification, stream and marks — we’ll map suitable Merchant Navy pathways in minutes.</p>
+        <ul class="home-elig-points">
+          <li>One-click answers only — no typing, no login</li>
+          <li>Academic eligibility guidance for deck, engine, rating and electrical routes</li>
+          <li>Clear Eligible / Potentially Eligible / Not Eligible results</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn home-btn-ghost" href="find-eligible-courses.html">Check My Eligibility <span aria-hidden="true">→</span></a>
+          <a class="home-text-cta" href="courses.html">Browse All Courses</a>
         </div>
-        <aside class="home-elig-steps reveal delay-1" aria-label="How the eligibility checker works">
-          <h3>How it works</h3>
-          <p>Four to five quick steps based on your education profile.</p>
-          <ol>
-            <li><span>1</span>Highest qualification</li>
-            <li><span>2</span>Stream / subjects</li>
-            <li><span>3</span>Overall &amp; English marks</li>
-            <li><span>4</span>See matching courses</li>
-          </ol>
-        </aside>
       </div>
+      <aside class="home-glass steps reveal delay-1" aria-label="How the eligibility checker works">
+        <h3>How it works</h3>
+        <p>Four to five quick steps based on your education profile.</p>
+        <ol class="home-stagger">
+          <li><span>1</span>Highest qualification</li>
+          <li><span>2</span>Stream / subjects</li>
+          <li><span>3</span>Overall &amp; English marks</li>
+          <li><span>4</span>See matching courses</li>
+        </ol>
+      </aside>
     </div>
   </section>
 
-  <!-- 7. SUCCESS STORIES -->
-  <section class="home-section home-stories" aria-labelledby="stories-heading">
+  <!-- SUCCESS STORIES -->
+  <section class="home-stage home-stories" aria-labelledby="stories-heading">
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/blue-hull.jpg" alt="" loading="lazy" width="2400" height="1600" />
+    </div>
     <div class="container">
-      <div class="home-sec-head left reveal">
-        <p class="home-kicker dark">Student Success Stories</p>
-        <h2 id="stories-heading">What our students say</h2>
+      <header class="home-stories-head reveal">
+        <p class="home-kicker">Student Success Stories</p>
+        <h2 id="stories-heading">What our students <em>say</em></h2>
+      </header>
+      <blockquote class="home-story-hero reveal">
+        <p>“RP Nauticals gave me clarity when everyone else was selling me a course. Kaushal sir mapped out three realistic paths and helped me pick the right one.”</p>
+        <footer><strong>Arjun Mehta</strong><span>Deck Cadet, Anglo-Eastern</span></footer>
+      </blockquote>
+      <div class="home-story-rail home-stagger">
+        <article><blockquote>“Muskan ma'am handled my CDC and passport paperwork end-to-end. Zero stress on my side. I focused on my exam, they handled the rest.”</blockquote><div><strong>Rohan Verma</strong><span>GME Trainee, MMSI</span></div></article>
+        <article><blockquote>“The mock interviews were tougher than the actual sponsorship interview. That's exactly what I needed.”</blockquote><div><strong>Sanya Kapoor</strong><span>TME Cadet</span></div></article>
+        <article><blockquote>“Even after I sailed, the team stayed in touch and helped me with my COP renewal. That's rare.”</blockquote><div><strong>Vikram Singh</strong><span>Second Officer</span></div></article>
+        <article><blockquote>“Honest, no-nonsense guidance. They told me what wouldn't work — and that saved me a year.”</blockquote><div><strong>Nikhil Rao</strong><span>Deck Cadet</span></div></article>
+        <article><blockquote>“From IMU-CET prep to Basic DC — one place, one team. Feels like a family.”</blockquote><div><strong>Aditya Sharma</strong><span>Pre-Sea Trainee</span></div></article>
       </div>
-
-      <div class="home-story-feature reveal">
-        <blockquote>
-          <p>“RP Nauticals gave me clarity when everyone else was selling me a course. Kaushal sir mapped out three realistic paths and helped me pick the right one.”</p>
-          <footer>
-            <strong>Arjun Mehta</strong>
-            <span>Deck Cadet, Anglo-Eastern</span>
-          </footer>
-        </blockquote>
-      </div>
-
-      <div class="home-story-grid">
-        <article class="reveal">
-          <blockquote>“Muskan ma'am handled my CDC and passport paperwork end-to-end. Zero stress on my side. I focused on my exam, they handled the rest.”</blockquote>
-          <div class="home-story-meta">
-            <strong>Rohan Verma</strong>
-            <span>GME Trainee, MMSI</span>
-          </div>
-        </article>
-        <article class="reveal delay-1">
-          <blockquote>“The mock interviews were tougher than the actual sponsorship interview. That's exactly what I needed.”</blockquote>
-          <div class="home-story-meta">
-            <strong>Sanya Kapoor</strong>
-            <span>TME Cadet</span>
-          </div>
-        </article>
-        <article class="reveal">
-          <blockquote>“Even after I sailed, the team stayed in touch and helped me with my COP renewal. That's rare.”</blockquote>
-          <div class="home-story-meta">
-            <strong>Vikram Singh</strong>
-            <span>Second Officer</span>
-          </div>
-        </article>
-        <article class="reveal delay-1">
-          <blockquote>“Honest, no-nonsense guidance. They told me what wouldn't work — and that saved me a year.”</blockquote>
-          <div class="home-story-meta">
-            <strong>Nikhil Rao</strong>
-            <span>Deck Cadet</span>
-          </div>
-        </article>
-        <article class="reveal">
-          <blockquote>“From IMU-CET prep to Basic DC — one place, one team. Feels like a family.”</blockquote>
-          <div class="home-story-meta">
-            <strong>Aditya Sharma</strong>
-            <span>Pre-Sea Trainee</span>
-          </div>
-        </article>
-        <article class="reveal delay-1 home-story-more">
-          <a href="testimonials.html">Read more success stories <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
+      <div class="home-center reveal"><a class="home-text-cta" href="testimonials.html">Read more success stories →</a></div>
     </div>
   </section>
 
-  <!-- 8. TEAM — six consistent profiles, empty photo areas -->
-  <section class="home-section home-team-sec" aria-labelledby="team-heading">
+  <!-- TEAM -->
+  <section class="home-team-sec" aria-labelledby="team-heading">
     <div class="container">
-      <div class="home-sec-head reveal">
+      <header class="home-mosaic-head reveal">
         <p class="home-kicker dark">Meet Our Team</p>
-        <h2 id="team-heading">The people behind RP Nauticals</h2>
+        <h2 id="team-heading">The people behind <em>RP Nauticals</em></h2>
         <p>Mentors and specialists supporting every student’s journey — from first counselling to sailing readiness.</p>
-      </div>
-      <div class="home-team-grid">
-        <article class="home-team-card reveal">
+      </header>
+      <div class="home-team-grid home-stagger">
+        <article class="home-team-card">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">Director</div>
           <div class="home-team-name">Kaushal Dhillon</div>
           <p class="team-quote">“I didn't want RP Nauticals to be another coaching center. I wanted it to be the guide I wish I'd had before I first stepped onto a ship.”</p>
         </article>
-        <article class="home-team-card reveal delay-1">
+        <article class="home-team-card">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">Centre Head</div>
           <div class="home-team-name">Muskan Dhawan</div>
           <p class="team-quote">&nbsp;</p>
         </article>
-        <article class="home-team-card reveal delay-2">
+        <article class="home-team-card">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">Operations Executive</div>
           <div class="home-team-name">Esha Kumari</div>
           <p class="team-quote">“Navigate with purpose. Lead with precision. Deliver with resilience.”</p>
         </article>
-        <article class="home-team-card reveal">
+        <article class="home-team-card">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">R&amp;D, Marketing and QA Specialist</div>
           <div class="home-team-name">Gayatri Negi</div>
           <p class="team-quote">“Focus on both, Quality personally and Quantity technologically. That's how businesses actually win!”</p>
         </article>
-        <article class="home-team-card home-team-empty reveal delay-1" aria-label="Team profile placeholder">
+        <article class="home-team-card home-team-empty" aria-label="Team profile placeholder">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">&nbsp;</div>
           <div class="home-team-name">&nbsp;</div>
           <p class="team-quote">&nbsp;</p>
         </article>
-        <article class="home-team-card home-team-empty reveal delay-2" aria-label="Team profile placeholder">
+        <article class="home-team-card home-team-empty" aria-label="Team profile placeholder">
           <div class="home-team-photo" aria-hidden="true"></div>
           <div class="home-team-role">&nbsp;</div>
           <div class="home-team-name">&nbsp;</div>
           <p class="team-quote">&nbsp;</p>
         </article>
       </div>
-      <div class="home-center reveal">
-        <a class="home-text-link" href="our-team.html">Meet the full team <span aria-hidden="true">→</span></a>
-      </div>
+      <div class="home-center reveal"><a class="home-text-cta dark" href="our-team.html">Meet the full team →</a></div>
     </div>
   </section>
 
-  <!-- 9. CONTACT / CTA -->
-  <section class="home-section home-cta-sec" aria-labelledby="cta-heading">
-    <div class="home-cta-media" aria-hidden="true">
-      <img src="assets/images/placeholders/merchant-ship.jpg" alt="" loading="lazy" width="1600" height="1067" />
+  <!-- CONTACT CTA -->
+  <section class="home-stage home-cta-sec" aria-labelledby="cta-heading">
+    <div class="home-media-fill" aria-hidden="true">
+      <img data-home-parallax src="assets/images/home/night-port.jpg" alt="" loading="lazy" width="2400" height="1602" />
     </div>
     <div class="container">
       <div class="home-cta-box reveal">
-        <p class="home-kicker on-dark">Free Counselling</p>
-        <h2 id="cta-heading">Ready to chart your career at sea?</h2>
+        <p class="home-kicker">Free Counselling</p>
+        <h2 id="cta-heading">Ready to chart your career <em>at sea?</em></h2>
         <p>Book a free counselling session with a mentor who's been there. No sales pitch — just an honest plan.</p>
         <div class="hero-actions">
-          <a class="btn home-btn-solid" href="contact.html">Book Free Counselling</a>
-          <a class="btn home-btn-ghost" href="https://wa.me/918882755714?text=Hello%20RP%20Nauticals%2C%20I%27m%20interested%20in%20learning%20more%20about%20your%20Merchant%20Navy%20programs.%20Could%20someone%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-          <a class="btn home-btn-ghost" href="articles.html">Read Career Guides</a>
+          <a class="btn home-btn-ghost" href="contact.html">Book Free Counselling <span aria-hidden="true">→</span></a>
+          <a class="home-text-cta" href="https://wa.me/918882755714?text=Hello%20RP%20Nauticals%2C%20I%27m%20interested%20in%20learning%20more%20about%20your%20Merchant%20Navy%20programs.%20Could%20someone%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          <a class="home-text-cta" href="articles.html">Read Career Guides</a>
         </div>
         <div class="home-cta-contacts">
           <a href="tel:+918882755714">+91 88827 55714</a>
@@ -513,7 +358,6 @@
   </section>
 </main>
 
-<!-- 10. FOOTER -->
 <footer class="footer home-footer" role="contentinfo">
   <div class="container">
     <div class="home-footer-top">
@@ -595,6 +439,7 @@
 </footer>
 <a class="chatbot-fab" href="https://wa.me/918882755714?text=Hello%20RP%20Nauticals%2C%20I%27m%20interested%20in%20learning%20more%20about%20your%20Merchant%20Navy%20programs.%20Could%20someone%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" aria-label="Chat with RP Nauticals on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.5.7 4.9 2 7L4 29l6.7-1.8c2 1.1 4.2 1.7 6.6 1.6h.02c6.9 0 12.4-5.5 12.4-12.4C29.7 8.5 24.2 3 16 3zm0 22.7c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1-3.9-.3-.4a10.4 10.4 0 0 1-1.6-5.6c0-5.7 4.6-10.3 10.3-10.3 5.7 0 10.3 4.6 10.3 10.3 0 5.7-4.6 10.3-10.3 10.3zm5.6-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1s-1.3-.5-2.5-1.5c-.9-.8-1.5-1.9-1.7-2.2s0-.5.1-.6c.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.3 3.1c.2.2 2.2 3.3 5.3 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.2-.7.2-1.4.2-1.5-.1-.1-.3-.2-.5-.3z"/></svg></a>
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/home.js" defer></script>
 <script src="assets/js/carousel_images.js"></script>
 <script src="assets/js/carousel.js"></script>
 </body></html>
