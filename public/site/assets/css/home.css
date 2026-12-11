@@ -56,10 +56,14 @@ body.home .home-media-fill {
 body.home .home-media-fill img {
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
   display: block;
   transform: scale(1.06);
   will-change: transform;
+}
+html:has(body.home) {
+  overflow-x: hidden;
 }
 body.home .home-btn-ghost {
   display: inline-flex;
@@ -165,6 +169,9 @@ body.home .hero.home-hero {
   overflow: hidden;
   background: var(--home-navy-deep);
 }
+body.home .home-hero .home-media-fill img {
+  animation: home-hero-zoom 8s ease-out forwards;
+}
 body.home .home-hero::after {
   content: "";
   position: absolute;
@@ -173,6 +180,22 @@ body.home .home-hero::after {
   background:
     linear-gradient(90deg, rgba(3, 11, 24, 0.78) 0%, rgba(3, 11, 24, 0.35) 48%, rgba(3, 11, 24, 0.2) 100%),
     linear-gradient(180deg, rgba(3, 11, 24, 0.35) 0%, rgba(3, 11, 24, 0.08) 42%, rgba(3, 11, 24, 0.72) 100%);
+  animation: home-overlay-in 1.2s ease forwards;
+}
+@keyframes home-hero-zoom {
+  from { transform: scale(1.14); }
+  to { transform: scale(1.06); }
+}
+@keyframes home-overlay-in {
+  from { opacity: 0.35; }
+  to { opacity: 1; }
+}
+body.home .nav.on-hero {
+  animation: home-nav-in 0.9s ease 0.15s both;
+}
+@keyframes home-nav-in {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: none; }
 }
 body.home .home-hero-content {
   position: relative;
@@ -217,6 +240,7 @@ body.home .home-hero-stats {
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(3, 11, 24, 0.55);
   backdrop-filter: blur(10px);
+  animation: home-rise 1s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
 }
 body.home .home-hero-stats-grid {
   display: grid;
@@ -244,93 +268,93 @@ body.home .home-stat .lbl {
 
 body.home .home-rise {
   opacity: 0;
-  transform: translateY(22px);
-  animation: home-rise 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform: translateY(28px);
+  animation: home-rise 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
-body.home .home-rise.d1 { animation-delay: 0.1s; }
-body.home .home-rise.d2 { animation-delay: 0.22s; }
-body.home .home-rise.d3 { animation-delay: 0.34s; }
-body.home .home-rise.d4 { animation-delay: 0.46s; }
+body.home .home-rise.d1 { animation-delay: 0.35s; }
+body.home .home-rise.d2 { animation-delay: 0.55s; }
+body.home .home-rise.d3 { animation-delay: 0.75s; }
+body.home .home-rise.d4 { animation-delay: 0.95s; }
 @keyframes home-rise { to { opacity: 1; transform: none; } }
 
-/* ===== ABOUT overlapping ===== */
+/* ===== ABOUT cinematic ===== */
 body.home .home-about {
   position: relative;
-  background: var(--home-navy-deep);
-  padding: clamp(48px, 8vw, 100px) 0;
-}
-body.home .home-about-stage {
-  position: relative;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 20px;
-  min-height: 620px;
-}
-body.home .home-about-photo {
-  margin: 0;
-  width: min(68%, 820px);
-  min-height: 560px;
+  padding: clamp(72px, 10vw, 120px) 0;
   overflow: hidden;
-  position: relative;
+  min-height: 78svh;
+  display: flex;
+  align-items: center;
 }
-body.home .home-about-photo img {
-  width: 100%;
-  height: 100%;
-  min-height: 560px;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.8s ease;
-}
-body.home .home-about-photo:hover img { transform: scale(1.04); }
-body.home .home-about-panel {
+body.home .home-about::after {
+  content: "";
   position: absolute;
-  right: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: min(480px, 46%);
-  background: rgba(255, 255, 255, 0.96);
-  color: var(--home-ink);
-  padding: clamp(28px, 4vw, 44px);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(105deg, rgba(3, 11, 24, 0.88) 0%, rgba(3, 11, 24, 0.55) 52%, rgba(3, 11, 24, 0.35) 100%);
+}
+body.home .home-about-inner {
+  position: relative;
   z-index: 2;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
 }
-body.home .home-about-panel h2 {
-  color: var(--home-navy);
-  font-size: clamp(1.9rem, 3vw, 2.6rem);
-  margin: 0 0 14px;
-  line-height: 1.15;
+body.home .home-about-copy h2 {
+  font-size: clamp(2.1rem, 3.8vw, 3.3rem);
+  margin: 0 0 16px;
+  line-height: 1.12;
 }
-body.home .home-about-panel h2 em { color: var(--home-ocean); }
-body.home .home-about-panel > p {
-  color: var(--home-muted);
-  line-height: 1.65;
-  margin: 0 0 22px;
+body.home .home-about-lead {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin: 0 0 26px;
+  max-width: 36rem;
+  font-size: 1.05rem;
 }
 body.home .home-about-rules {
   display: grid;
   gap: 0;
-  border-top: 1px solid rgba(6, 21, 41, 0.1);
-  margin-bottom: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-bottom: 26px;
 }
 body.home .home-about-rules > div {
   display: grid;
-  grid-template-columns: 40px 1fr;
+  grid-template-columns: 44px 1fr;
   gap: 12px;
-  padding: 14px 0;
-  border-bottom: 1px solid rgba(6, 21, 41, 0.1);
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 body.home .home-about-rules span {
   font-weight: 700;
-  color: var(--home-ocean);
-  letter-spacing: 0.06em;
+  color: var(--home-cyan);
+  letter-spacing: 0.08em;
   font-size: 0.9rem;
 }
 body.home .home-about-rules p {
   margin: 0;
-  color: var(--home-muted);
-  line-height: 1.5;
-  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.55;
+  font-size: 0.98rem;
 }
+body.home .home-about-side {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  min-height: 360px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+body.home .home-about-side img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+}
+body.home .home-about-side:hover img { transform: scale(1.04); }
 
 /* ===== IMMERSIVE STATEMENT ===== */
 body.home .home-immerse {
@@ -761,7 +785,7 @@ body.home .home-team-sec {
   background:
     radial-gradient(900px 400px at 10% 0%, rgba(30, 111, 184, 0.18), transparent 60%),
     linear-gradient(180deg, #071a33 0%, #040d1c 100%);
-  padding: clamp(72px, 9vw, 110px) 0;
+  padding: clamp(64px, 8vw, 96px) 0;
 }
 body.home .home-team-sec .home-mosaic-head h2 { color: #fff; }
 body.home .home-team-sec .home-mosaic-head h2 em { color: var(--home-cyan); }
@@ -770,44 +794,62 @@ body.home .home-team-sec .home-kicker.dark { color: var(--home-cyan); }
 body.home .home-team-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 14px;
 }
 body.home .home-team-card {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 18px;
+  padding: 18px 16px 20px;
 }
 body.home .home-team-photo {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  margin-bottom: 16px;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  overflow: hidden;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.08)),
-    repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(255, 255, 255, 0.03) 10px, rgba(255, 255, 255, 0.03) 20px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.1)),
+    repeating-linear-gradient(-45deg, transparent, transparent 8px, rgba(255, 255, 255, 0.04) 8px, rgba(255, 255, 255, 0.04) 16px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  flex: 0 0 auto;
+}
+body.home .home-team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+body.home .home-team-photo--empty {
+  /* reserved blank frame until photo is provided */
 }
 body.home .home-team-role {
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--home-cyan);
   font-weight: 700;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
+  line-height: 1.35;
 }
 body.home .home-team-name {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   font-weight: 700;
   color: #fff;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 body.home .home-team-card .team-quote {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.68);
-  line-height: 1.55;
-  font-size: 0.92rem;
-  min-height: 3.4em;
-  padding-left: 12px;
+  margin: 0 0 12px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.5;
+  font-size: 0.9rem;
+  padding-left: 10px;
   border-left: 2px solid rgba(126, 200, 227, 0.4);
+}
+body.home .home-team-card .team-bio {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.55;
+  font-size: 0.84rem;
 }
 body.home .home-team-sec .home-text-cta.dark {
   color: #fff;
@@ -976,19 +1018,17 @@ body.home .home-stagger.is-on > * {
 }
 
 @media (max-width: 960px) {
-  body.home .home-about-stage { min-height: 0; }
-  body.home .home-about-photo {
-    width: 100%;
-    min-height: 320px;
+  body.home .home-about {
+    min-height: 0;
+    padding: 64px 0;
   }
-  body.home .home-about-photo img { min-height: 320px; }
-  body.home .home-about-panel {
-    position: relative;
-    right: auto;
-    top: auto;
-    transform: none;
-    width: 100%;
-    margin-top: -48px;
+  body.home .home-about-inner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  body.home .home-about-side,
+  body.home .home-about-side img {
+    min-height: 240px;
   }
   body.home .home-elig-layout,
   body.home .home-footer-top {
@@ -1004,29 +1044,60 @@ body.home .home-stagger.is-on > * {
     margin-left: 0;
     text-align: left;
   }
+  body.home .home-hero-content {
+    padding: calc(var(--nav-h) + 36px) 0 36px;
+  }
 }
 
 @media (max-width: 640px) {
-  body.home .home-hero h1 { font-size: clamp(2.3rem, 11vw, 3.1rem); }
+  body.home .home-hero {
+    min-height: 92svh;
+  }
+  body.home .home-hero h1 { font-size: clamp(2.15rem, 10.5vw, 2.85rem); }
+  body.home .home-hero .hero-lead {
+    font-size: 1rem;
+    margin-bottom: 22px;
+  }
   body.home .home-hero .hero-actions,
   body.home .home-cta-box .hero-actions,
   body.home .home-glass .hero-actions {
     flex-direction: column;
     align-items: stretch;
+    gap: 14px;
   }
   body.home .home-btn-ghost { justify-content: center; width: 100%; }
-  body.home .home-hero-stats-grid,
+  body.home .home-text-cta { justify-content: center; }
+  body.home .home-hero-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   body.home .home-why-grid,
   body.home .home-story-rail,
-  body.home .home-team-grid,
   body.home .home-footer-cols {
     grid-template-columns: 1fr;
   }
+  body.home .home-team-grid {
+    grid-template-columns: 1fr;
+  }
   body.home .home-stat {
-    border-right: 0;
+    padding: 14px 8px;
+  }
+  body.home .home-stat:nth-child(odd) {
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  body.home .home-stat:nth-child(1),
+  body.home .home-stat:nth-child(2) {
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
-  body.home .home-stat:last-child { border-bottom: 0; }
+  body.home .home-stat:nth-child(2),
+  body.home .home-stat:nth-child(4) {
+    border-right: 0;
+  }
+  body.home .home-stat .num { font-size: 1.45rem; }
+  body.home .home-mosaic {
+    padding: 0;
+    gap: 8px;
+    grid-auto-rows: minmax(210px, 58vw);
+  }
   body.home .home-mosaic-tile,
   body.home .home-mosaic-tile.xl,
   body.home .home-mosaic-tile.tall,
@@ -1036,14 +1107,52 @@ body.home .home-stagger.is-on > * {
   body.home .home-band,
   body.home .home-band-head,
   body.home .home-immerse,
-  body.home .home-cta-sec {
-    min-height: 62svh;
+  body.home .home-cta-sec,
+  body.home .home-about {
+    min-height: 0;
   }
+  body.home .home-band,
+  body.home .home-band-head {
+    min-height: 58svh;
+  }
+  body.home .home-immerse { min-height: 52svh; }
+  body.home .home-cta-sec { min-height: 68svh; padding: 64px 0; }
+  body.home .home-band-copy h3 { font-size: 1.65rem; }
+  body.home .home-why-grid li { min-height: 0; padding: 20px 16px; }
+  body.home .home-story-rail article { min-height: 0; }
+  body.home .home-team-card {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 4px 12px;
+    padding: 14px;
+  }
+  body.home .home-team-photo {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 0;
+    grid-row: 1 / span 3;
+  }
+  body.home .home-team-role { grid-column: 2; }
+  body.home .home-team-name { grid-column: 2; margin-bottom: 0; }
+  body.home .home-team-card .team-quote,
+  body.home .home-team-card .team-bio {
+    grid-column: 1 / -1;
+  }
+  body.home .home-glass { padding: 22px 18px; }
+  body.home .home-courses-mosaic,
+  body.home .home-team-sec {
+    padding: 56px 0;
+  }
+  body.home .home-footer-top { gap: 28px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  body.home .home-rise {
+  body.home .home-rise,
+  body.home .home-hero-stats,
+  body.home .nav.on-hero,
+  body.home .home-hero .home-media-fill img,
+  body.home .home-hero::after {
     animation: none !important;
     opacity: 1;
     transform: none;
@@ -1054,7 +1163,7 @@ body.home .home-stagger.is-on > * {
     transition: none;
   }
   body.home .home-media-fill img,
-  body.home .home-about-photo img,
+  body.home .home-about-side img,
   body.home .home-mosaic-tile img {
     transition: none;
   }
