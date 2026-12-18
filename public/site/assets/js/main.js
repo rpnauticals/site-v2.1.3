@@ -25,7 +25,7 @@
   }
 
   // Adaptive navigation — show what fits, overflow into a "More" dropdown.
-  // Links are hidden from the left ("Home" first).
+  // Hide from the right so Home / About stay visible in the header.
   if (links) {
     var items = Array.prototype.slice.call(links.querySelectorAll(':scope > li'));
     var more = document.createElement('li');
@@ -82,15 +82,25 @@
       var moreWidth = more.getBoundingClientRect().width || 96;
       available -= (moreWidth + gap);
 
-      var hideCount = 0;
-      while (hideCount < items.length - 1 && total > available) {
-        total -= (widths[hideCount] + gap);
-        hideCount++;
+      // Prefer hiding low-priority links first; keep Home, About, and Contact visible.
+      var hideOrder = [];
+      for (var i = items.length - 1; i >= 0; i--) {
+        var label = ((items[i].querySelector('a') || {}).textContent || '').trim().toLowerCase();
+        if (label === 'home' || label === 'about' || label === 'contact') continue;
+        hideOrder.push(i);
       }
-      for (var i = 0; i < hideCount; i++) {
-        items[i].hidden = true;
+      var hidden = [];
+      var running = total;
+      for (var h = 0; h < hideOrder.length && running > available; h++) {
+        var idx = hideOrder[h];
+        running -= (widths[idx] + gap);
+        hidden.push(idx);
+      }
+      hidden.sort(function (a, b) { return a - b; });
+      for (var j = 0; j < hidden.length; j++) {
+        items[hidden[j]].hidden = true;
         var clone = document.createElement('li');
-        clone.innerHTML = items[i].innerHTML;
+        clone.innerHTML = items[hidden[j]].innerHTML;
         moreMenu.appendChild(clone);
       }
       if (!moreMenu.children.length) more.hidden = true;
